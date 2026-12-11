@@ -1,4 +1,4 @@
-# 💊 Medicine Expiry Tracker
+# Medicine Expiry Tracker
  
 A simple web app that helps a medical shop track its medicine stock and see which batches are expired or expiring soon, so they can be removed or returned to the supplier in time.
  
